@@ -16,6 +16,4 @@ Android Studio will be used as my front-end support. Firebase Hosting will perfo
 
 Functionality
 
-My Polishes will offer multiple organizational features for the users' nail polish inventory. The polishes can be reviewed by color, brand, favorites, or likeness This Mobile App will allow the user to rate the likeness of each stored polish from one to four stars, four being the best. The user will be able to store up to three photos per polish, the brand of each p
-
-polish, attach a smiley face if they like it, and rank the polish in stars. 
+My Polishes will offer multiple organizational features for the users' nail polish inventory. The polishes can be reviewed by color, brand, favorites, or likeness This Mobile App will allow the user to rate the likeness of each stored polish from one to four stars, four being the best. The user will be able to store up to three photos per polish, the brand of each polish, attach a smiley face if they like it, and rank the polish in stars. 
