@@ -1,0 +1,21 @@
+Project description
+
+My Polishes” an app to inventory your personally owned nail polish by logging up to three photos, brand, color, favorite, and personal rating.
+
+Problem addressing
+
+Have you ever been out shopping and did not remember if you had the right nail polish to match the outfit you are buying? Or were you browsing polishes away from home and wondering if you have that color. Well, “My Polishes” is the App you need. You can easily open this Android App and browse through your nail polish inventory. You will never duplicate purchase polish again using, “My Polishes”.
+
+Platform
+
+Hybrid. My Mobile App will be developed as a Hybrid which is easier and faster than Native to develop while requiring less maintenance. Tough I am risking slower speed; my aim is to reach more users. This cost–effective platform desire low testing time in exchange will allow me to contribute this time to features and user experience.
+
+Front/Back end support
+
+Android Studio will be used as my front-end support. Firebase Hosting will perform the back-end support for the application development.
+
+Functionality
+
+My Polishes will offer multiple organizational features for the users' nail polish inventory. The polishes can be reviewed by color, brand, favorites, or likeness This Mobile App will allow the user to rate the likeness of each stored polish from one to four stars, four being the best. The user will be able to store up to three photos per polish, the brand of each p
+
+polish, attach a smiley face if they like it, and rank the polish in stars. 
